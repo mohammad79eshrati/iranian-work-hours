@@ -1,0 +1,14 @@
+# This directory stores your personal work data
+# Files here are ignored by git for privacy
+
+# Example worked.json format:
+# {
+#   "1": 160.5,
+#   "2": 68.0
+# }
+
+# Example holidays.json format:
+# {
+#   "1": [1, 2, 3, 4, 12, 13],
+#   "2": []
+# }
